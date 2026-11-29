@@ -17,10 +17,10 @@ Evaluation Committee through a single-blind review process. All submitted
 artifacts compete for the Distinguished Artifact Award, which is decided by
 that committee.
 
-See the [Call for Contributions](/call-for-contributions/#artifact-evaluation)
-for the current overview of the artifact evaluation process.
+See the [Call for Artifacts](/call-for-artifacts/) for evaluation criteria,
+submission requirements, and important dates.
 
 <div class="information-notice">
-  <strong>Further details:</strong> Submission instructions, dates, and the
-  award recipient will be published when available.
+  <strong>Further details:</strong> The award recipient will be published when
+  available.
 </div>

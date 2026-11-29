@@ -13,6 +13,16 @@ export default [
     ],
   },
   {
+    title: "Artifacts",
+    url: "/call-for-artifacts/",
+    timezone: "All deadlines refer to AoE time (Anywhere on Earth).",
+    dates: [
+      { date: "2027-03-25", label: "March 25, 2027", milestone: "Artifact Submission Deadline" },
+      { date: "2027-04-01", label: "April 1, 2027", milestone: "End of Kick-the-Tires Phase" },
+      { date: "2027-04-22", label: "April 22, 2027", milestone: "Badge Decisions and Distinguished Artifact Award Notification" },
+    ],
+  },
+  {
     title: "Industry Track",
     url: "/industry-track/",
     timezone: "All dates refer to AoE time (Anywhere on Earth).",

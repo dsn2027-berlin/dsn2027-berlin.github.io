@@ -18,9 +18,10 @@ export default {
     {
       title: "Call for Contributions",
       url: "/call-for-contributions/",
-      activeUrls: ["/call-for-contributions/", "/industry-track/", "/disrupt/"],
+      activeUrls: ["/call-for-contributions/", "/call-for-artifacts/", "/industry-track/", "/disrupt/"],
       children: [
         { title: "Research Track", url: "/call-for-contributions/" },
+        { title: "Artifacts", url: "/call-for-artifacts/" },
         { title: "Industry Track", url: "/industry-track/" },
         { title: "Disrupt", url: "/disrupt/" },
       ],

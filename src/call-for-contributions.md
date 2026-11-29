@@ -70,7 +70,7 @@ Independently of the paper category, we expect all papers to provide enough deta
 
 DSN supports open science, where authors of accepted papers are encouraged to make their code and datasets publicly available to ensure reproducibility and replicability by other researchers. Therefore, DSN 2027 offers a separate artifact evaluation track that is open to all accepted papers from all three categories of the research track. The goals of the artifact track are to (1) increase confidence in a paper's claims and results, and (2) facilitate future research via publicly available datasets and tools.
 
-At the time of submission, authors must indicate whether they intend to submit an artifact for their submission, and the type of artifact (code, dataset, or both). For more information, see the call for artifacts at [dsn.org](http://dsn.org).
+At the time of submission, authors must indicate whether they intend to submit an artifact for their submission, and the type of artifact (code, dataset, or both). For submission requirements, badges, and dates, see the [Call for Artifacts](/call-for-artifacts/).
 
 Information about the artifact submission will not be shared with the Research Track PC. The artifact does not need to be submitted at the same time of the paper. The artifacts will be evaluated by a dedicated Artifacts Evaluation (AE) committee through a single-blind review process, where authors should be available to respond quickly during the artifact evaluation. All artifacts submitted will compete for a "Distinguished Artifact Award" to be decided by that committee.
 

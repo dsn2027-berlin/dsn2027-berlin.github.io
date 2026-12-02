@@ -27,7 +27,7 @@ An artifact can be code, a dataset, or both, and one paper may have one of each.
 Artifact submission has two steps: a declaration with the paper, and the artifact itself after acceptance.
 
 1. **With the research paper (December 2, 2026).** Indicate in the paper submission form whether you intend to submit an artifact, and whether it will be code, a dataset, or both. This answer is not binding; you are allowed to change your mind later.
-2. **After acceptance (see Important dates).** Submit the artifact through the artifact submission form. The form link will be added when available.
+2. **After acceptance (see Important dates).** Submit your artifact through [EasyChair](https://easychair.org/conferences/?conf=dsn2027) and select **DSN 2027 - Artifacts Track**.
 
 The artifact must be archived on [Zenodo](https://zenodo.org/) or [Figshare](https://figshare.com/). Both are open-access repositories that guarantee long-term storage and issue a DOI, which is a more stable reference than a URL. Submissions hosted only on GitHub or another software development platform are not accepted. You are welcome to keep a copy there as well, but the archived version with a DOI is the one that is evaluated and cited.
 

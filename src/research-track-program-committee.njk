@@ -20,7 +20,15 @@ permalink: /committees/research-track-program-committee/
         </tr>
       </thead>
       <tbody>
+        {% set previousRole = "" %}
         {% for person in conference.researchTrackProgramCommittee %}
+          {% set role = person.role or "PC Members" %}
+          {% if role != previousRole %}
+            <tr class="committee-role-row">
+              <td colspan="3"><b>{{ role }}</b></td>
+            </tr>
+            {% set previousRole = role %}
+          {% endif %}
           <tr>
             <td class="committee-name">{{ person.name }}</td>
             <td>{{ person.affiliation }}</td>
